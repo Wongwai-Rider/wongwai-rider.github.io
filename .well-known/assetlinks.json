@@ -1,8 +1,18 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.wongwai_rider.twa",
-        "sha256_cert_fingerprints": ["22:B1:6F:B7:6E:2F:C1:53:F1:39:3D:5C:BB:D7:1E:3B:0C:3A:DF:12:25:BF:89:25:0E:F0:5C:31:23:86:F0:8B"]
-      }
-    }]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.wongwai_rider.twa",
+      "sha256_cert_fingerprints": ["22:B1:6F:B7:6E:2F:C1:53:F1:39:3D:5C:BB:D7:1E:3B:0C:3A:DF:12:25:BF:89:25:0E:F0:5C:31:23:86:F0:8B"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ktkshop.admin",
+      "sha256_cert_fingerprints": ["3E:78:77:DC:62:7E:50:4A:3C:9F:CC:EE:3D:49:01:1E:47:80:13:90:F1:AF:1E:74:05:8D:59:BB:11:1C:31:BC"]
+    }
+  }
+]
