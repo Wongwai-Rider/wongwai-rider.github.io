@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.wongwai_rider.twa",
+        "sha256_cert_fingerprints": ["22:B1:6F:B7:6E:2F:C1:53:F1:39:3D:5C:BB:D7:1E:3B:0C:3A:DF:12:25:BF:89:25:0E:F0:5C:31:23:86:F0:8B"]
+      }
+    }]
